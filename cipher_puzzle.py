@@ -1,6 +1,6 @@
 from escape_puzzle import EscapePuzzle
 
-
+#cipher_puzzle
 class CipherPuzzle(EscapePuzzle):
     def __init__(self):
         super().__init__("Cipher Terminal", "PISAY")
