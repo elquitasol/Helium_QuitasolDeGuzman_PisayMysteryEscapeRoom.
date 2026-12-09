@@ -12,5 +12,10 @@ After completing all the challenges, we would finally be able to get out of lock
 
 ## INSTRUCTIONS TO RUNNING THE PROGRAM
 
-1. Prerequisites
-  Make sure you have 
+A. Prerequisites
+  Make sure you have these before running the program:
+   1. Python interpreter
+   2. Code editor or IDE (e.g. Pycharm or VS Code)
+
+B. Downloading The Code
+  
