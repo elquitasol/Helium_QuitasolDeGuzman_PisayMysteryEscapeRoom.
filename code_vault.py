@@ -1,6 +1,6 @@
 from escape_puzzle import EscapePuzzle
 
-
+#code_vault
 class CodeVault(EscapePuzzle):
     def __init__(self):
         super().__init__("Final Security Lock", "5152")
