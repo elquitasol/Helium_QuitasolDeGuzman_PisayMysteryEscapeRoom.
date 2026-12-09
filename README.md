@@ -30,5 +30,5 @@ C. Running The Code
 
 ## CONTRIBUTIONS OF EACH PROGRAMMER
 
-  Nash: Maker of the Code
-  Eli : Maker of the Github and this readme
+  -Nash: Maker of the Code
+  -Eli : Maker of the Github and this readme
