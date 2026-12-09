@@ -18,4 +18,5 @@ A. Prerequisites
    2. Code editor or IDE (e.g. Pycharm or VS Code)
 
 B. Downloading The Code
-  
+  In the repository menu, press the code button (the green button) and press ZIP to download a ZIP file of the
+  code.
